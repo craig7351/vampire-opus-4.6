@@ -1,0 +1,16 @@
+# General
+.DS_Store
+Thumbs.db
+*~
+*.log
+
+# Dependencies
+node_modules/
+dist/
+.env
+
+# Python (as requested)
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
